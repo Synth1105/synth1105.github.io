@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="post-container">
+<small class="post-date">{{ page.date }}</small>
+<h1 class="post-header">{{ page.title }}</h1>
+<p class="post-content">{{ page.description }}</p>
+</div>
+{% endblock %}

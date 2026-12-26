@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="posts-container">
+	{% for page in section.pages %}
+	<article class="posts-article">
+		
+		<small class="posts-date">{{ page.date }}</small>
+		<a class="posts-header" href="{{ page.permalink | safe }}">
+			<h1>{{ page.title }}</h1>
+		</a>
+		<p class="posts-desc">{{ page.description }}</p>
+	</article>
+	{% endfor %}
+</div>
+{% endblock %}
